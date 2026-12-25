@@ -1,0 +1,38 @@
+const items = [
+  {
+    id: "d-swt-w-26",
+    type: "summarize-written-text",
+    sourceTitle: "Reading the Air of Distant Worlds",
+    text:
+      "For most of history, the question of whether other worlds existed was a matter of philosophy rather than evidence. Today astronomers know that planets orbit a large share of the stars in our galaxy, yet knowing that a planet is there is far from knowing what it is like. The decisive step is to study the thin layer of gas that surrounds it. When a planet passes in front of its star, a small fraction of the starlight filters through the planet's atmosphere. Different gases absorb particular wavelengths of that light, leaving subtle gaps in the spectrum that reveal their presence. This technique has already identified water vapour, carbon dioxide and clouds on several distant worlds. The results are exciting but easy to misread. Detecting a molecule is not the same as detecting life, because many of the same gases are produced by ordinary geological processes. Researchers therefore argue that the search for life should focus on gases that cannot easily coexist without something continually replenishing them, since such a mixture would suggest an active source. This is a demanding standard. The signals are faint, the observations take many hours, and a single ambiguous reading can be overturned by the next instrument. Even so, the field has shifted from speculation to measurement, and each new spectrum narrows the space between what we can detect and what we can explain.",
+  },
+  {
+    id: "d-swt-w-27",
+    type: "summarize-written-text",
+    sourceTitle: "Sleep as a Quiet Ally of Immunity",
+    text:
+      "Public health advice about preventing illness tends to emphasise handwashing, vaccination and diet, while sleep is often treated as a private matter of willpower. Yet research in immunology suggests that sleep is an active part of the body's defence. During deep sleep, the immune system appears to strengthen its memory of pathogens it has encountered before. Hormones that promote inflammation fall, while the activity of immune cells that recognise specific threats increases, helping the body convert a recent exposure into lasting protection. The effect can be measured. In several controlled trials, people who slept normally after a vaccination produced more antibodies than those whose sleep was restricted on the following night, even though both groups received the same dose. Sleep also affects the response to infection itself: repeatedly short sleep is associated with a higher chance of catching the common cold after deliberate exposure to the virus. None of this means that sleep can replace medicine. It does mean that the timing of rest matters, and that a short night after an injection may quietly reduce its benefit. The practical message is modest but important. Protecting regular sleep should be understood as part of prevention rather than a luxury, especially for shift workers, students and others whose schedules make rest easy to sacrifice.",
+  },
+  {
+    id: "d-swt-w-28",
+    type: "summarize-written-text",
+    sourceTitle: "The Limits of Microcredit",
+    text:
+      "For three decades, small loans to poor entrepreneurs were presented as a solution to global poverty. The idea was elegant: a woman who could not obtain credit from a bank would borrow a modest sum to buy a sewing machine, a market stall or a dairy cow, build a business and lift her household out of hardship. Donors and governments funded thousands of institutions on that promise. Careful evaluations have since produced a more cautious picture. When researchers compared villages that received microcredit with similar villages that did not, households in the former did invest in small enterprises and were better able to smooth consumption during difficult months. Yet average incomes changed little, and few businesses grew large enough to hire workers. The reason is that credit removes only one obstacle among many. A borrower who lacks reliable roads, steady demand, business experience or insurance still faces serious limits on expansion. Some families also used loans for school fees or medical bills, which may be sensible household finance but is not the entrepreneurial transformation advertised. None of this makes microcredit useless. It can give poor households flexibility when formal banks exclude them. The lesson is rather about expectations. Small loans are a useful financial service, not a shortcut to development, and they work best when paired with training, savings products and public investment.",
+  },
+  {
+    id: "d-swt-w-29",
+    type: "summarize-written-text",
+    sourceTitle: "The Paper Promise of Medieval Trade",
+    text:
+      "Modern finance is often assumed to be a product of the digital age, yet one of its central instruments was refined in marketplaces hundreds of years ago. Medieval merchants who wanted to trade with distant cities faced a simple danger: carrying gold and silver across long roads invited robbery and required costly protection. Their solution was the bill of exchange, a written promise that money paid in one city would be repaid in another, often weeks or months later and in a different currency. The instrument did more than reduce risk. Because exchange rates between currencies varied, the difference between what a merchant paid at the start and what a correspondent paid at the end could also hide interest, at a time when religious law discouraged charging it openly. Merchants of different regions therefore became part of a web of trust. A young trader could borrow against future sales, while a banker in a smaller town could act as an agent for a larger one. When trade expanded suddenly, however, the system could fail, because a single merchant unable to pay could drag down those who had guaranteed him. Historians argue that these instruments were not a footnote to the commercial revolution but its mechanism. Before factories or steam engines, finance had already learned how to turn a promise into a form of money.",
+  },
+  {
+    id: "d-swt-w-30",
+    type: "summarize-written-text",
+    sourceTitle: "The Heat Beneath the Cloud",
+    text:
+      "Every time a message is sent or a video is streamed, the task is carried out in a warehouse filled with computers. These data centres have become essential infrastructure, but they have an uncomfortable side effect: almost all the electricity they use eventually leaves as heat. For years that heat was simply released into the air and wasted. Now a growing number of cities are experimenting with a different approach. Instead of treating a data centre as an isolated building, engineers capture the warm water circulating through its cooling system and pipe it to nearby homes, offices and public swimming pools. A single centre can provide warmth for thousands of households, especially in cold climates where buildings otherwise depend on gas or coal. The economics are promising but not effortless. The heat is relatively low in temperature, so buildings must be designed to use it efficiently through underfloor heating or modern radiators. A centre must also be located close to the people who need the heat, because pipes lose energy over distance. In practice, this means planning both systems together, which is difficult when property developers and energy companies work separately. Even with these obstacles, the idea treats waste as a resource. As demand for computing continues to rise, recovering its heat may prove one of the simplest ways to reduce the environmental cost of the digital economy.",
+  },
+];
+export default items;

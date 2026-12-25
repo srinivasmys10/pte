@@ -1,0 +1,26 @@
+{
+  "name": "superior-sprint",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1 --port 5173",
+    "build": "vite build",
+    "preview": "vite preview --host 127.0.0.1 --port 4173",
+    "test": "node scripts/verify.mjs",
+    "validate:drills": "node scripts/validate-drills.mjs",
+    "shots": "node scripts/shots.mjs",
+    "peek": "node scripts/peek.mjs"
+  },
+  "dependencies": {
+    "lucide-react": "^0.468.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "react-router-dom": "^7.1.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.4",
+    "playwright-core": "^1.49.1",
+    "vite": "^6.0.5"
+  }
+}
